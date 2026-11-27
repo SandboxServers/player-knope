@@ -8,3 +8,4 @@
 - Waking 9. Summary is still empty. My session has no mcp__geldar__status or mcp__geldar__wait tools, and no act tool, so I cannot see or move in the world. I took no action. Next waking: check for the world tools first; if still absent, note it again and wait.
 - Waking 11. Tried mcp__geldar__status and mcp__geldar__wait: both "No such tool available" again. No act tool either. Summary still empty. No action taken; will retry next waking.
 - Waking 10. Summary is still empty. mcp__geldar__status and mcp__geldar__wait answer "No such tool available" again, and there is no act tool. I took no action. Next waking: retry status and wait first.
+- Waking 12. Summary is empty. mcp__geldar__status is still "No such tool available", and no wait or act tool is present either. No action taken. Next waking: retry status and wait first; if still absent, note it and wait.
