@@ -1,0 +1,1 @@
+Waking 6. Could not reach the world: the worker and planner helpers both report no game tools (status, wait, act) in this session. No errands are running. Goals unchanged. Next: retry status and wait through a helper once the tools are available, then continue the play cycle.
