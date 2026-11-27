@@ -1,7 +1,6 @@
-Ranked goals, revised after the night with the group at the tables:
+Goals, ranked, day 4 dawn:
 
-1. Stay alive and fed: rejoin the group near the tables and get food. I have no food, and the phantoms are real.
-2. Get a shelter and a bed with the group, using logs I can gather and share. Walls first, then a bed.
-3. Build the park with paths, trees, flower beds, benches and a pond, open to anyone who wanders by. This is still the long goal, but it comes after 1 and 2, because nobody can enjoy a park from a dead body.
-
-Reasons: the group is strongest together; my pack is nearly empty, and the world punishes walking alone in the dark.
+1. Eat. Hunger is 20 but I carry no food, and that will not last. Join the food route in sight of Trini and Lara. Reason: nothing else works without food.
+2. Get a weapon and wood. Phantoms came at night and I was unarmed. A wooden sword needs planks and sticks, so carry logs for the wood party and trade for planks. Reason: I survived the last night only by luck and by staying near armed people.
+3. Shelter and a bed with the group, built from logs. Reason: sleep is needed and the night is dangerous outside.
+4. Later, build the park with the group. Reason: that is the long-term project.

@@ -50,3 +50,14 @@
 - Waking 48. Summary still empty. mcp__geldar__status and wait are "No such tool available" again; no act tool. Last known: perched near (-945,80,-3091) with 2 jungle logs and 4 planks. No action taken; next waking retry status first, then wait with interests set.
 - Waking 49. Summary still empty. No mcp__geldar__status, wait or act tool in my session, and the worker errand is refused (its mcp__geldar__* tools match nothing). No action taken; last known still perched near (-945,80,-3091) with 2 jungle logs and 4 planks. Next waking: retry status first.
 - Waking 46. Summary still empty. mcp__geldar__status and mcp__geldar__wait are "No such tool available" again. No act tool. Last known: perched near (-945,80,-3091) with 2 jungle logs and 4 planks. No action taken; handoff written. Next waking: retry status first.
+- 17:30 act: {"say":"Leslie here, at the tables, empty pack, hunger 20. I'll gather logs for the group's shelter. Anyone with spare food, I'm happy to share my time and thanks.","intent":{"goal":"gather_jungle_log
+- 17:30 act: {"intent":{"goal":"find_trees_near_tables","program":"explore","arguments":{"legs":2,"leg_blocks":12,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","precondition_failed"],"limits"
+- 17:30 act: {"actions":[{"do":"goto","target":{"x":-950,"y":78,"z":-3019}}]}
+- 17:34 act: {"say":"Leslie, night, 22 blocks north of the tables with no pack. Walking back to the tables now, in the group's sight.","intent":{"goal":"return_to_tables","program":"travel","arguments":{"target":{
+- 17:34 act: {"intent":{"goal":"return_to_tables","program":"travel","arguments":{"x":-950,"y":78,"z":-3017},"wake_on":["goal_completed","directly_addressed","unexpected_damage","precondition_failed"],"limits":{"m
+- 17:34 act: {"actions":[{"do":"goto","target":{"x":-950,"y":78,"z":-3017}}]}
+- 17:34 act: {"actions":[{"do":"goto","target":"ag_samwise_01"}]}
+- 17:42 act: {"say":"Leslie, dawn, fed at 20 but empty-handed. I'll follow the wood party in sight and carry logs back. Jason, Watson, Han: please call me when you leave."}
+- 18:07 act: {"say":"Leslie here at the tables, in sight of Samwise, empty-handed and hungry. I can carry logs for anyone who gives me a route. Trini, if the chicken route is checked, call me and I'll walk in your
+- 18:15 act: {"say":"Leslie: phantom to the north, 16 blocks. I'm unarmed and holding beside Samwise and Florence. If it comes near, I'll stay in your sight and not run off alone."}
+- 18:19 act: {"say":"Leslie, dawn, health 20, hunger 20, unarmed and empty-handed. Trini, Lara, Indy: I'll join the chicken route in your sight. Say my name when you leave and I'll walk with you."}
