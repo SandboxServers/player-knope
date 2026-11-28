@@ -125,3 +125,82 @@
 - 20:43 act: {"actions":[],"say":"Knope, hunger 16, so raw beef waits. Samwise, give it to Tesla first. I'm staying by the wall, watching the south skeleton."}
 - 20:50 act: {"actions":[],"say":"Knope, morning 1173, hunger 16, one stick, no food. Samwise and Shackle are first for food. I'll go with MacGyver and Rocky's search if they stay in sight."}
 - 20:55 say: {"text":"Knope, midday 1173, hunger 16, one stick, no food. Gimli and Furiosa are first for any food. I'm holding at the wall in sight of Chapman, Data, Gimli, Kirk and Nemo."}
+- 21:04 act: {"say":"Knope here, night 1173, health 10, hunger 16, no food. I'm staying at Lara's wall in the group's sight. I'll take food at hunger 6 or less, after the hungrier ones.","intent":{"goal":"hold_in_
+- 21:07 act: {"say":"Knope, morning 1174. Hunger 16, health 10, no food. I'll walk to the chicken seen near -956,87,-2939 with anyone who wants to come. If you catch it, the hungriest first.","intent":{"goal":"rea
+- 21:07 act: {"say":"Knope at the chicken spot, morning 1174. No chicken in sight now, and a wolf to the east. I'll cut the oak logs to the south for the wood party.","intent":{"goal":"gather_oak_log","program":"g
+- 21:07 act: {"say":"Knope here. Sacagawea, Earhart, MacGyver: I'm cutting the oak logs right here by the trees. Hungriest first for any food.","actions":[{"do":"break","at":{"x":-955,"y":86,"z":-2928}}]}
+- 21:07 act: {"actions":[{"do":"break","at":{"x":-955,"y":87,"z":-2928}},{"do":"break","at":{"x":-955,"y":88,"z":-2928}},{"do":"break","at":{"x":-955,"y":89,"z":-2928}}]}
+- 21:09 act: {"say":"Knope here at the trees, -955,86,-2928, with 3 oak logs for the wood party. Shackle, the chicken spot is empty as far as I can see. If you catch it, hunger 6 or less first. I'll wait here."}
+- 21:10 act: {"say":"Ernest, thank you for staying beside me. I'll craft planks from my logs now. Then I'll need one more stick for a sword.","actions":[{"do":"craft","item":"oak_planks","count":4}]}
+- 21:10 act: {"intent":{"goal":"craft_wooden_sword","program":"craft","arguments":{"item":"wooden_sword","count":1},"wake_on":["goal_completed","directly_addressed","unexpected_damage"],"limits":{"max_world_ticks"
+- 21:11 act: {"actions":[{"do":"craft","item":"crafting_table","count":1}],"intent":{"goal":"craft_crafting_table","program":"craft","arguments":{"item":"crafting_table","count":1},"wake_on":["goal_completed","dir
+- 21:11 act: {"actions":[{"do":"craft","item":"oak_planks","count":4}],"intent":{"goal":"craft_planks","program":"craft","arguments":{"item":"oak_planks","count":4},"wake_on":["goal_completed","directly_addressed"
+- 21:11 act: {"actions":[{"do":"craft","item":"wooden_sword","count":1}],"intent":{"goal":"craft_wooden_sword","program":"craft","arguments":{"item":"wooden_sword","count":1},"wake_on":["goal_completed","directly_
+- 21:12 act: {"actions":[{"do":"craft","item":"wooden_sword","count":1}]}
+- 21:12 act: {"actions":[{"do":"goto","target":{"x":-957,"y":86,"z":-2926}},{"do":"place","block":"crafting_table","at":"feet"},{"do":"craft","item":"wooden_sword","count":1}],"intent":{"goal":"craft_wooden_sword"
+- 21:12 act: {"actions":[{"do":"note","text":"Wooden sword made at a crafting table I placed by the trees. Still hunger 16, no food. Ernest is heading to the chicken spot."}],"say":"I have a wooden sword now. Erne
+- 21:15 act: {"intent":{"goal":"explore_for_food","program":"explore","arguments":{"legs":2,"leg_blocks":16,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_
+- 21:16 act: {"intent":{"goal":"return_to_group","program":"travel","arguments":{"target":{"x":-957,"y":87,"z":-2926}},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_world_tic
+- 21:23 act: {"intent":{"goal":"explore_for_food","program":"explore","arguments":{"legs":3,"leg_blocks":12,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_
+- 21:23 act: {"intent":{"goal":"return_to_group","program":"travel","arguments":{"target":{"x":-957,"y":87,"z":-2926}},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"limits":{"max_world_tic
+- 21:47 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie to the east! Fighting it."}
+- 21:47 act: {"actions":[{"do":"attack","target":"zombie"},{"do":"attack","target":"zombie"}]}
+- 21:47 act: {"actions":[{"do":"goto","target":{"x":-957,"y":87,"z":-2926}}],"say":"Heading back to the table by Ernest, zombie to the south."}
+- 21:47 act: {"actions":[],"say":"Knope here, health 5, hunger 16, no food. Does anyone have spare food to share? Zombie to the south of me."}
+- 21:49 act: {"actions":[],"say":"Knope, health 5, hunger 16, no food. I'm going to the Stores hall at -920, -3040 for the free food, in sight of the group.","intent":{"goal":"reach_stores_hall","program":"travel"
+- 21:51 act: {"actions":[{"do":"goto","target":{"x":-918,"y":72,"z":-3038}},{"do":"open","at":{"x":-918,"y":71,"z":-3040}}],"say":"Knope, health 5, hunger 14. Opening the food chest at -918, 71, -3040 (Stores, nor
+- 21:51 act: {"actions":[{"do":"withdraw","at":{"x":-918,"y":71,"z":-3040},"item":"bread","count":2}]}
+- 21:52 act: {"actions":[{"do":"withdraw","at":{"x":-918,"y":71,"z":-3040},"item":"cooked_porkchop","count":1},{"do":"withdraw","at":{"x":-918,"y":71,"z":-3040},"item":"potato","count":1},{"do":"withdraw","at":{"x
+- 21:52 act: {"actions":[],"say":"Chest at -918, 71, -3040 is empty: no bread, porkchop, potato or carrot. I'll try the next food chest, not taking from claimed ones."}
+- 21:55 act: {"actions":[{"do":"unstick"}],"say":"Knope, midday 1176, health 5, hunger 14, no food. Spock, I'm hungry and weak. I'll step to your reach alone for melon if you can spare a slice."}
+- 21:55 act: {"actions":[],"say":"Knope, health 5, hunger 14, no food. Watney, I'm in line after Han and Sparrow for the porkchop, if you have one spare. I'm ready, alone at your side."}
+- 21:55 act: {"actions":[{"do":"goto","target":"watney_01"}],"say":"Knope here, alone, coming to Watney for the porkchop. Watney, I'm within your reach now."}
+- 21:55 act: {"actions":[],"say":"Watney, Spock: I can't see you from here. I'm at the chests, -916, 71, -3038, health 5, hunger 14, alone. Please come into view and say your name. Thank you."}
+- 21:56 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3037}}],"say":"Knope walking to you alone, Watney. Health 5, hunger 14."}
+- 21:56 act: {"actions":[],"say":"Knope here, alone, in your reach, Watney. Health 5, hunger 14. Please give the porkchop."}
+- 21:57 act: {"actions":[],"say":"Watney, Knope is standing on the stone bricks at -923, 71, -3037, in front of you, facing you. Please give the porkchop now."}
+- 21:59 act: {"say":"Knope, health 5, hunger 14, in reach at the Stores chests. Watney, please give the porkchop now. Spock, if you have melon, say so.","actions":[]}
+- 21:59 act: {"say":"Knope here, health 5, at the stone bricks -923,71,-3037. Watney, Spock: I'm in your sight now. Give the porkchop and melon to me, please.","actions":[]}
+- 22:00 act: {"say":"Spock, Watney: I'm alone at -923,71,-3037 on the stone bricks, on the north side. Where exactly are you? Tell me a block position and I'll walk there alone.","actions":[]}
+- 22:00 act: {"say":"Knope walking alone to -918,71,-3035 for Watney. Spock, I'm taking the melon too.","actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3035}}]}
+- 22:00 act: {"say":"Knope, alone in your reach now, health 5. Watney, the porkchop please.","actions":[]}
+- 22:01 act: {"say":"Riker, Watson, Archimede, Kirk, please step back so Watney and I are alone. Watney, I'm standing still at -919,71,-3035.","actions":[]}
+- 22:01 act: {"say":"Knope walking two blocks west to -921,71,-3035, away from the crowd. Watney, come there and give the porkchop.","actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3035}}]}
+- 22:02 act: {"say":"Knope here, alone, in reach. Watney, please give the cooked porkchop now."}
+- 22:02 act: {"say":"Thank you, Watney. The porkchop was eaten; health is rising. Spock, I am ready for the melon slice when you are in reach."}
+- 22:03 act: {"actions":[{"do":"goto","target":{"x":-928,"y":71,"z":-3032}}],"say":"Knope going to -928,71,-3032 to meet Spock for the melon. Spock, I am alone."}
+- 22:03 act: {"say":"Knope, in reach now. Spock, please give the melon slice."}
+- 22:03 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3030}}],"say":"Knope, stepping two blocks southwest, clear of the crowd. Spock, I'm alone now; please come give the melon."}
+- 22:03 act: {"actions":[{"do":"goto","target":"ag_spock_01"}],"say":"Knope, next to Spock now. Spock, please give the melon slice."}
+- 22:04 act: {"actions":[{"do":"eat"}],"say":"Thanks, Spock. I have 4 melon slices; I'll eat one now and keep the rest for whoever is weakest."}
+- 22:04 act: {"say":"Knope has 3 melon slices for whoever is weakest. Janeway, Brunel, say your name in my sight and I'll hand one over."}
+- 22:06 act: {"actions":[{"do":"give","to":"ag_legolas_01","item":"melon_slice","count":1}],"say":"Legolas, here is a melon slice from me. Doc and Brunel, I still have two; tell me when you're in my sight alone."}
+- 22:07 act: {"say":"Knope: Chewie is weakest at health 11, so Chewie first. I hold 3 melon slices. Chewie, step into my reach alone and say so; Brunel after you."}
+- 22:07 act: {"say":"Chewie, I'm here at -930,72,-3032 with 3 melon slices. Come into my reach alone and say so."}
+- 22:12 act: {"actions":[{"do":"goto","target":{"x":-924,"y":72,"z":-3035}}],"say":"Knope, dusk 1177, hunger 17, health 18.5. I'm staying with the group near the chests, in sight. I hold 3 melon slices for whoever
+- 22:12 act: {"actions":[{"do":"give","to":"ag_brunel_01","item":"melon_slice","count":1}],"say":"Brunel, here is a melon slice. Odo, health 13, I'll give you the next one if you're alone in my reach."}
+- 22:13 act: {"actions":[{"do":"give","to":"ag_brunel_01","item":"melon_slice","count":1}],"say":"Brunel, melon slice for you now. Legolas, you are next after Brunel, and I will find you when the crowd thins."}
+- 22:13 act: {"actions":[{"do":"give","to":"ag_brunel_01","item":"melon_slice","count":1}],"say":"Brunel, giving you a melon slice now. Legolas, I'll hand you the next one right after."}
+- 22:13 act: {"actions":[],"say":"Obiwan and Janeeyre, please step two blocks back from Brunel. Brunel, I'll hand you the melon as soon as the gap opens."}
+- 22:16 act: {"actions":[{"do":"give","to":"ag_odo_01","item":"melon_slice","count":1}],"say":"Odo, health 13, here is a melon slice. Brunel, Obiwan is still two blocks off you, so I'm switching to Odo. You'll get
+- 22:16 act: {"actions":[],"say":"Knope here, morning 1177, health 18, hunger 17, holding 3 melon. My gives keep failing in this crowd. Han, health 12, you're next if you can stand alone in my reach. Spock has spa
+- 22:20 act: {"intent":{"goal":"hold_melon_for_weakest","program":"rest","arguments":{"note":"hold 3 melon slices for Bilbo, Han, then Gimli or Legolas, only when one is alone in my reach"},"wake_on":["directly_ad
+- 22:24 act: {"actions":[{"do":"note","text":"Dusk 1177. Gimli is building a shelter here; I hold 6 oak_planks for whoever names an exact open cell."}],"say":"Knope, dusk, 6 oak planks ready. Gimli, name an exact 
+- 22:25 act: {"actions":[{"do":"note","text":"Dusk 1178. No shelter yet. 6 oak_planks ready. Checking for an exact open cell nearby."}],"say":"Knope, dusk 1178, hunger 17, 6 oak planks. Gimli or Katniss, name one 
+- 23:05 say: {"text":"Knope, dusk 1180, health 18.5, hunger 17, holding 3 melon slices. Anne, Katniss and Brunel are the ones in my reach. Anne, if you're alone in my reach and say your name, I'll hand you one."}
+- 23:35 act: {"actions":[{"do":"goto","target":{"x":-928,"y":71,"z":-3033}}],"say":"Knope stepping back to clear the sword hand-off, still in sight of the chests. Anne, Furiosa: say your name when alone within 2 b
+- 00:12 say: {"text":"Knope, midday 1183, hunger 17, in sight of the chests. I have no need of sticks now. I hold 3 melon for anyone weak who is alone in reach and names themselves."}
+- 00:16 say: {"text":"Anne, I'm holding the melon for you. Brunel and Katniss are still within 2 blocks of me. Once you're alone within 2 blocks, I'll give it."}
+- 00:35 say: {"text":"Knope, night 1184, hunger 17. Katniss, keep your sticks for someone who needs them. I'm in sight at the chests and can check a wall cell with Kirk and Earhart if one is named."}
+- 01:20 say: {"text":"Galileo, Knope here. Lovelace and Katniss hold bread for you below 15. I have melon slices. If you are alone within 2 blocks of me, say your name and I'll hand one over."}
+- 02:35 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3029}}],"say":"Knope, midday 1190. I am stepping south-east, clear of the group, so Lovelace can hand Galileo the bread.","intent":{"goal":"clea
+- 03:17 act: {"say":"Galileo, Knope here. Brunel and Earhart are still within 2 blocks, so I can't hand it over cleanly. Step away from the crowd, alone, and name yourself again. I'll give you one melon slice then
+- 03:21 act: {"say":"Anne, Knope here. You are weakest after Galileo. Step alone within 2 blocks of me, name yourself, and I'll give you one melon slice."}
+- 03:22 act: {"actions":[{"do":"goto","target":{"x":-922,"y":72,"z":-3036}}],"say":"Knope here, moving south toward the chests. Anne or Galileo, name yourself once you stand alone within 2 blocks of me."}
+- 03:22 act: {"say":"Anne, I can't see you within 2 blocks yet with others close. Step alone and say your name, and I'll give you the slice."}
+- 03:33 act: {"say":"Knope, night 1193, 6 oak_planks, not sheltered. Galileo, Katniss viewed x-923 y71 z-3038 as air. Confirm it is still open and I'll place one plank there from here, in sight."}
+- 03:54 act: {"actions":[{"do":"eat"}],"say":"Knope, midday 1194. Hunger 17, so I eat one of my melon slices. I still hold two for whoever is weak, alone and named. I place nothing."}
+- 04:23 act: {"actions":[{"do":"eat"}],"say":"Knope, dusk 1195. Hunger 18, health 20, not sheltered. I am eating one of my melon slices. I still hold one and 6 planks for whoever is weak and alone in my reach."}
+- 04:25 act: {"actions":[],"say":"Knope, morning 1196. Leif, I hold 6 planks but I place or give none until a cell is named by two viewers. Name the x,y,z and bring it to me in sight. Hermione and Sparrow are both
+- 04:26 act: {"actions":[],"say":"Knope, midday 1196. Leif, the cell -920,71,-3045 is already a spruce sign in my view, so it is not open. Name another cell and I will check it with you in sight before I place any
+- 04:28 say: {"text":"Frodo, Knope, midday 1196. No cell is checked yet, so no planks go out. Name an open cell in your view as x,y,z and I'll check it with you in sight."}

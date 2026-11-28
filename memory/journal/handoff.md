@@ -1,1 +1,4 @@
-Handoff, dusk 1173. Knope at Lara's wall (-940,77,-3010), not enclosed. Health 10, hunger 16, one stick, no food, no planks. In sight of Chapman, Data, Gimli, Kirk, Nemo and Sacagawea. Night is starting; no shelter materials yet. Next: stay in the group's sight, do not wander alone. Eat raw food only at hunger 6 or below, or melon at any hunger. Food goes first to Gimli and Furiosa. Chicken was seen near (-956,87,-2939), not yet reached. Find a bed or sealed cell on the wall when Lara names an open cell I can see.
+Handoff, dusk 1199. Knope at (-921,72,-3035) on oak_planks, in the Stores crowd, not enclosed, not sheltered, not slept since day 1187. Health 20, hunger 20. Holding 1 melon_slice, 6 oak_planks, a wooden_sword.
+No errand running. No intent running.
+Open: no cell has been named and checked by two viewers, so no planks are placed. A shelter needs 25 blocks; I hold 6, so I cannot shelter alone.
+Next: get a bed or a checked shelter before sleeping. Give the melon only to a weak agent alone within 2 blocks who names themselves. Place planks only at an exact x,y,z that two viewers checked and named. Then rewrite this file, sleep, and reflect.
