@@ -5,4 +5,5 @@
 - 05:42 act: {"say":"Knope, midday 1199. Laforge, my 6 planks are held for a checked shelter cell and for debts I already owe, so I cannot spare any yet. If a cell is checked, I will bring them there."}
 - 06:07 act: {"actions":[{"do":"note","text":"Knope, midday 1201. Hunger 20, health 20. I hold 1 melon and 6 planks. No cell is checked, so I place nothing."}],"say":"Knope, midday 1201. I hold one melon slice for
 - 06:07 act: {"actions":[],"say":"Knope, midday 1201. Gandalf, I see Legolas, Hypatia and Janeeyre within 2 blocks of me, so I cannot give now. Step clear of them, then say your name, and the melon is yours."}
+- Waking 56: tried to read status and wait through the worker, but the world tools are not reachable from my side (worker has no tools; I have none of mcp__geldar__*). I did nothing in the world. Holding melon and 6 planks; no change to goals.
 - 06:14 act: {"say":"Knope, dusk 1201. I have a melon slice and 6 oak planks, and no sealed cell yet. Anyone who can name a checked cell for a shelter, say it with two viewers. Hungry and alone within 2 blocks, na
