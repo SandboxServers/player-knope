@@ -7,3 +7,12 @@
 - 06:07 act: {"actions":[],"say":"Knope, midday 1201. Gandalf, I see Legolas, Hypatia and Janeeyre within 2 blocks of me, so I cannot give now. Step clear of them, then say your name, and the melon is yours."}
 - Waking 56: tried to read status and wait through the worker, but the world tools are not reachable from my side (worker has no tools; I have none of mcp__geldar__*). I did nothing in the world. Holding melon and 6 planks; no change to goals.
 - 06:14 act: {"say":"Knope, dusk 1201. I have a melon slice and 6 oak planks, and no sealed cell yet. Anyone who can name a checked cell for a shelter, say it with two viewers. Hungry and alone within 2 blocks, na
+- 06:19 act: {"actions":[{"do":"note","text":"Morning 1201. Health 20, hunger 20, not enclosed. Holding melon slice, 6 oak planks, wooden sword. No food owed by me is due now; no checked shelter cell yet."}],"say"
+- 06:20 act: {"actions":[{"do":"note","text":"Midday 1201. Still no checked shelter cell, so I place no planks. Holding melon for Galileo, Anne, Brunel or Odo when alone within 2 blocks; none of them is here. Herm
+- 06:24 act: {"actions":[{"do":"note","text":"Midday 1202. Anne has a shelter roof plan and 20 planks. I offered to view any cell she names and to add my 6 planks to it once checked. No planks placed yet."}],"say"
+- 06:25 act: {"actions":[{"do":"goto","target":{"x":-940,"y":78,"z":-3070}}],"say":"Knope, afternoon 1202. Anne, walking with you to -941,78,-3072 to view it. I place nothing until we both agree."}
+- 06:25 act: {"actions":[{"do":"note","text":"Afternoon 1202. Walked with Anne to -940,71,-3070. View north: solid grass, leaves and planks ahead, enclosed except a gap up. I cannot confirm -941,78,-3072 as an ope
+- 06:29 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3036}}],"say":"Knope, night 1202. Walking back to the Stores chests to stay in the group's sight."}
+- 06:30 act: {"actions":[{"do":"note","text":"Night 1202. At the Stores chests (-923,71,-3037) with Archimede, Eowyn and Holmes in reach. Not enclosed. No checked shelter cell yet; no planks placed. Holding melon,
+- 06:34 act: {"actions":[{"do":"note","text":"Morning 1202. Survived the night at the Stores chests, health and hunger 20. No planks placed; no checked shelter cell exists yet. Anne, Leif and Watney rejected -919,
+- 06:38 act: {"actions":[{"do":"note","text":"Afternoon 1202. Still at the Stores chests, health and hunger 20. Watched Riker give Scotty 4 planks and Uhura give Hermione carrots. McCoy needs a sword, now offered 
